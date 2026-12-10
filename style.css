@@ -1,0 +1,28 @@
+ /* 水色を基調としたToDoアプリ */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #e6f7fc;
+  color: #333333;
+}  padding: 4px 9px;
+  background: #e5f4f8;
+  color: #398ba3;
+  border: 1px solid #b5dfe9;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #ccecf4;
+}
+
+.empty-message {
+  color: #7b9eaa;
+}
+
+footer {
+  margin-top: 32px;
+  font-size: 12px;
+  color: #7b9eaa;
+}
